@@ -2,10 +2,12 @@
 This repository contains all the necessary Files to run this Task using psychopy.
 
 # How to run
-1) Refer to the [Getting Started](https://github.com/laureate-institute-for-brain-research/EFT/wiki/Getting-Started) page.
-2) clone the repo `$ git clone https://github.com/laureate-institute-for-brain-research/EFT.git`
-3) Open PsychoPy
-4) Open the `StimTool.py` File
+1) clone the repo `$ git clone https://github.com/laureate-institute-for-brain-research/Suicidal-Implicit-Association-Task.git
+` or download the zip file.
+2) Download [Psychopy3](https://www.psychopy.org/download.html)
+3) Open PsychoPy3 Runner
+4) Add the `StimTool.py` File to the runner.
+5) Click the Green 'run' button.
 5) Enter Subject ID (no spaces), Administrator ID (any letter), Choose 'Free' for Experiment Order. Press OK
 6) Select `Implicit Association Task` for Program. Press Ok to continue
 7) Under Run Number, select an 'RP' for practice Run or an 'R1' for the actual run.
