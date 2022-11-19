@@ -1,5 +1,5 @@
 # Suicidal Implicit Association Task
-This repository contains all the necessary Files to run this Task using psychopy.
+This repository contains all the necessary Files to run this Task using psychopy3.
 
 # How to run
 1) clone the repo `$ git clone https://github.com/laureate-institute-for-brain-research/Suicidal-Implicit-Association-Task.git
